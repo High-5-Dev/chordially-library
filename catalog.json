@@ -3,15 +3,81 @@
   "version": 1,
   "collections": [
     {
-      "id": "christmas-carols",
-      "name": "Christmas Carols",
-      "description": "Traditional carols in the public domain, in easy keys.",
-      "songCount": 16,
+      "id": "celtic-shanties",
+      "name": "Celtic & Sea Shanties",
+      "description": "Irish and Scottish songs and sailors' work songs, good on mandolin.",
+      "songCount": 29,
       "revision": 1,
-      "url": "packs/christmas-carols.json",
-      "bytes": 10192,
-      "sha256": "495422366805eb130a93ce6463f30d5f2fa0fcadb0813c7418171d9b589e1c09",
+      "url": "packs/celtic-shanties.json",
+      "bytes": 39512,
+      "sha256": "f8a5351b13e1513407fcaaca7d0ac19bf4eb7bc4b943280ba99b4f622bcd0fb8",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "childrens-songs",
+      "name": "Children's Songs",
+      "description": "Nursery rhymes and sing-alongs with two or three easy chords.",
+      "songCount": 35,
+      "revision": 1,
+      "url": "packs/childrens-songs.json",
+      "bytes": 25257,
+      "sha256": "391c5aad1db94dd001bc67baf0822d986b74382e6e21b6de0d58d5fca0b5a8b4",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "christmas-carols",
+      "name": "Christmas",
+      "description": "Carols, hymns and Christmas songs in easy keys, plus chord-only charts for favorite standards.",
+      "songCount": 117,
+      "revision": 3,
+      "url": "packs/christmas-carols.json",
+      "bytes": 121304,
+      "sha256": "786fd63fe16fb370b84603b317bdcec655f2d69025f464dbaa11389f54de8d85",
+      "license": "Words and music are in the public domain, except the chord-only charts, which include no words or melody. Chord arrangements by Chordially."
+    },
+    {
+      "id": "folk-campfire",
+      "name": "Folk & Campfire",
+      "description": "American folk songs and spirituals everyone can sing along to.",
+      "songCount": 32,
+      "revision": 1,
+      "url": "packs/folk-campfire.json",
+      "bytes": 32555,
+      "sha256": "9da1adfcea10f6107bb862a83eebf4d3fb4c2123ca8eba31e8d13e38e271795c",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "gospel-spirituals",
+      "name": "Gospel Songs & Spirituals",
+      "description": "Gospel songs, camp-meeting choruses and spirituals for worship and sing-alongs.",
+      "songCount": 44,
+      "revision": 1,
+      "url": "packs/gospel-spirituals.json",
+      "bytes": 50798,
+      "sha256": "5d9f756a51521b61544f1117f3224c7bcc7b690991e275b9ab41b06527dcea17",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "hymns",
+      "name": "Hymns",
+      "description": "Well-loved hymns in the public domain, in easy keys.",
+      "songCount": 69,
+      "revision": 1,
+      "url": "packs/hymns.json",
+      "bytes": 84194,
+      "sha256": "c2d25e91a3621be3ba0c42894870b3d9a9e3bba87b9f28ae42ffd5aa9e73ac2f",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "old-time-bluegrass",
+      "name": "Old-Time & Bluegrass",
+      "description": "Traditional jam-session songs and fiddle tunes with words, in the usual keys.",
+      "songCount": 27,
+      "revision": 1,
+      "url": "packs/old-time-bluegrass.json",
+      "bytes": 28416,
+      "sha256": "4587f2b8cf5ac1ef881098656db6779c4d096dfa28b74f6c1a83e62514a8122f",
+      "license": "Traditional words and music in the public domain. Chord arrangements by Chordially."
     }
   ]
 }
