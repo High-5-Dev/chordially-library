@@ -1,0 +1,16 @@
+{
+  "format": "chordially-catalog",
+  "version": 1,
+  "collections": [
+    {
+      "id": "christmas-carols",
+      "name": "Christmas Carols",
+      "description": "Traditional carols in the public domain, in easy keys.",
+      "songCount": 16,
+      "revision": 1,
+      "url": "packs/christmas-carols.json",
+      "bytes": 10192,
+      "sha256": "495422366805eb130a93ce6463f30d5f2fa0fcadb0813c7418171d9b589e1c09"
+    }
+  ]
+}
