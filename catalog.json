@@ -3,6 +3,17 @@
   "version": 1,
   "collections": [
     {
+      "id": "blues-early-jazz",
+      "name": "Blues & Early Jazz",
+      "description": "Traditional blues and ballads and early jazz standards from New Orleans to Chicago.",
+      "songCount": 15,
+      "revision": 1,
+      "url": "packs/blues-early-jazz.json",
+      "bytes": 14469,
+      "sha256": "cea9ea6f2901290e98bf05c5057132c69b263b8030eb2b12aaca17410ac73e51",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
       "id": "celtic-shanties",
       "name": "Celtic & Sea Shanties",
       "description": "Irish and Scottish songs and sailors' work songs, good on mandolin.",
@@ -36,6 +47,28 @@
       "license": "Words and music are in the public domain, except the chord-only charts, which include no words or melody. Chord arrangements by Chordially."
     },
     {
+      "id": "college-school-songs",
+      "name": "College & School Songs",
+      "description": "Alma maters, college songs and old student songs, in easy keys.",
+      "songCount": 10,
+      "revision": 1,
+      "url": "packs/college-school-songs.json",
+      "bytes": 10735,
+      "sha256": "77e27fb2d8a5da9fbf7fbc1f21c355574efc8abefea1ebaf8ef33338593ded14",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "cowboy-western",
+      "name": "Cowboy & Western",
+      "description": "Cowboy songs and ballads of the trail, the range and the frontier.",
+      "songCount": 18,
+      "revision": 1,
+      "url": "packs/cowboy-western.json",
+      "bytes": 29334,
+      "sha256": "4126dfa749b653949f620dd35f6e723f435b5a691fab45b19f46b569f8ed675f",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
       "id": "folk-campfire",
       "name": "Folk & Campfire",
       "description": "American folk songs and spirituals everyone can sing along to.",
@@ -58,6 +91,28 @@
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
+      "id": "hawaiian",
+      "name": "Hawaiian",
+      "description": "Mele from the Kingdom and Territory of Hawaiʻi: royal songs, anthems and hymns in the Hawaiian language.",
+      "songCount": 5,
+      "revision": 1,
+      "url": "packs/hawaiian.json",
+      "bytes": 4671,
+      "sha256": "ba6e08ec339014b19704a2dd75e23467ec73edca199f4536701b8cc879f61d62",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "holidays-celebrations",
+      "name": "Holidays & Celebrations",
+      "description": "Songs for birthdays, weddings, anniversaries, Thanksgiving, New Year, graduations and other gatherings.",
+      "songCount": 17,
+      "revision": 1,
+      "url": "packs/holidays-celebrations.json",
+      "bytes": 17502,
+      "sha256": "d67575ed4dd272e46ab354cf2b0f32901d8800677c08ae5dff33e744a7a04908",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
       "id": "hymns",
       "name": "Hymns",
       "description": "Well-loved hymns in the public domain, in easy keys.",
@@ -66,6 +121,17 @@
       "url": "packs/hymns.json",
       "bytes": 84194,
       "sha256": "c2d25e91a3621be3ba0c42894870b3d9a9e3bba87b9f28ae42ffd5aa9e73ac2f",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "lullabies",
+      "name": "Lullabies",
+      "description": "Gentle cradle songs and evening hymns for bedtime, in easy keys.",
+      "songCount": 12,
+      "revision": 1,
+      "url": "packs/lullabies.json",
+      "bytes": 10441,
+      "sha256": "77914ab692ae5766779b34f4ff123c4d9d5b1b662cc53bb369d62cf87ffd8e79",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -78,6 +144,50 @@
       "bytes": 28416,
       "sha256": "4587f2b8cf5ac1ef881098656db6779c4d096dfa28b74f6c1a83e62514a8122f",
       "license": "Traditional words and music in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "parlor-tin-pan-alley",
+      "name": "Parlor & Tin Pan Alley",
+      "description": "Popular songs from the 1890s to the 1920s: barbershop harmonies, waltzes and sing-along favourites.",
+      "songCount": 25,
+      "revision": 1,
+      "url": "packs/parlor-tin-pan-alley.json",
+      "bytes": 17558,
+      "sha256": "6be0545ec677ea4f1c06dfa9f8a583f62ec3c7697997e65163fc6b56a48c8f00",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "patriotic",
+      "name": "Patriotic Songs",
+      "description": "National and patriotic songs from the United States, Canada, Britain and Australia, from anthems to marching songs.",
+      "songCount": 24,
+      "revision": 1,
+      "url": "packs/patriotic.json",
+      "bytes": 29057,
+      "sha256": "dcf1b37a8bf78ed6d25b413141550283242deaad64dbd713f5bab2a7dcf0ae2d",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "rounds-camp-songs",
+      "name": "Rounds & Camp Songs",
+      "description": "Rounds to sing in parts and sing-along camp songs for a group around the fire.",
+      "songCount": 20,
+      "revision": 1,
+      "url": "packs/rounds-camp-songs.json",
+      "bytes": 14547,
+      "sha256": "b859e2d700572a0750f9ca2f8720b2b100b16bf2f2bd93fa569d368374fcc361",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
+    },
+    {
+      "id": "spanish-latin-american",
+      "name": "Spanish & Latin American",
+      "description": "Traditional songs from Mexico, Spain, Latin America and Brazil, from mariachi favourites to children's singing games.",
+      "songCount": 18,
+      "revision": 1,
+      "url": "packs/spanish-latin-american.json",
+      "bytes": 12252,
+      "sha256": "e6069426837fcdcda2d6db5eaf55fc4b6f88e969db286496ab3a3154d87187b9",
+      "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     }
   ]
 }
