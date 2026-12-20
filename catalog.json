@@ -7,10 +7,10 @@
       "name": "Blues & Early Jazz",
       "description": "Traditional blues and ballads and early jazz standards from New Orleans to Chicago.",
       "songCount": 15,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/blues-early-jazz.json",
-      "bytes": 14469,
-      "sha256": "cea9ea6f2901290e98bf05c5057132c69b263b8030eb2b12aaca17410ac73e51",
+      "bytes": 15508,
+      "sha256": "4012a9b2c83fdce1ce9d7800051cda9a6a04f00be26cd9be67200393880fd4ed",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -29,10 +29,10 @@
       "name": "Children's Songs",
       "description": "Nursery rhymes and sing-alongs with two or three easy chords.",
       "songCount": 35,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/childrens-songs.json",
-      "bytes": 25257,
-      "sha256": "391c5aad1db94dd001bc67baf0822d986b74382e6e21b6de0d58d5fca0b5a8b4",
+      "bytes": 42848,
+      "sha256": "25b1d82dade99475b95d9d37a471d63deb9a5d7d4d0b7b6bd4471d29536f543e",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -40,10 +40,10 @@
       "name": "Christmas",
       "description": "Carols, hymns and Christmas songs in easy keys, plus chord-only charts for favorite standards.",
       "songCount": 117,
-      "revision": 3,
+      "revision": 4,
       "url": "packs/christmas-carols.json",
-      "bytes": 121304,
-      "sha256": "786fd63fe16fb370b84603b317bdcec655f2d69025f464dbaa11389f54de8d85",
+      "bytes": 179919,
+      "sha256": "f2cec9d4db872c56d680301e169430fff3adf444634140f1ec9c7243f5d6a52b",
       "license": "Words and music are in the public domain, except the chord-only charts, which include no words or melody. Chord arrangements by Chordially."
     },
     {
@@ -73,10 +73,10 @@
       "name": "Folk & Campfire",
       "description": "American folk songs and spirituals everyone can sing along to.",
       "songCount": 32,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/folk-campfire.json",
-      "bytes": 32555,
-      "sha256": "9da1adfcea10f6107bb862a83eebf4d3fb4c2123ca8eba31e8d13e38e271795c",
+      "bytes": 46467,
+      "sha256": "4db25551f1a332b6d6017d514cc5bfb486c5a7294a2c4338404ff7fb39c511f8",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -84,10 +84,10 @@
       "name": "Gospel Songs & Spirituals",
       "description": "Gospel songs, camp-meeting choruses and spirituals for worship and sing-alongs.",
       "songCount": 44,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/gospel-spirituals.json",
-      "bytes": 50798,
-      "sha256": "5d9f756a51521b61544f1117f3224c7bcc7b690991e275b9ab41b06527dcea17",
+      "bytes": 68905,
+      "sha256": "8802b5112ec58df2eaa10c6a20aa2cdce271886473468a6952a37469d60d78bc",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -106,10 +106,10 @@
       "name": "Holidays & Celebrations",
       "description": "Songs for birthdays, weddings, anniversaries, Thanksgiving, New Year, graduations and other gatherings.",
       "songCount": 17,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/holidays-celebrations.json",
-      "bytes": 17502,
-      "sha256": "d67575ed4dd272e46ab354cf2b0f32901d8800677c08ae5dff33e744a7a04908",
+      "bytes": 23993,
+      "sha256": "347290b6141c81a54724433b56801a3bbc56588a9aa2f9061b295c202fbf4b3c",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -117,10 +117,10 @@
       "name": "Hymns",
       "description": "Well-loved hymns in the public domain, in easy keys.",
       "songCount": 69,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/hymns.json",
-      "bytes": 84194,
-      "sha256": "c2d25e91a3621be3ba0c42894870b3d9a9e3bba87b9f28ae42ffd5aa9e73ac2f",
+      "bytes": 150669,
+      "sha256": "e65b41e440ec6e6a39c5e0626d5e12f800f45538343098d1696ab3c59994d299",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -128,10 +128,10 @@
       "name": "Lullabies",
       "description": "Gentle cradle songs and evening hymns for bedtime, in easy keys.",
       "songCount": 12,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/lullabies.json",
-      "bytes": 10441,
-      "sha256": "77914ab692ae5766779b34f4ff123c4d9d5b1b662cc53bb369d62cf87ffd8e79",
+      "bytes": 11768,
+      "sha256": "92f007165b2e693d70768218733e4836e1573775bb3f5036567758372b0c9150",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -139,10 +139,10 @@
       "name": "Old-Time & Bluegrass",
       "description": "Traditional jam-session songs and fiddle tunes with words, in the usual keys.",
       "songCount": 27,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/old-time-bluegrass.json",
-      "bytes": 28416,
-      "sha256": "4587f2b8cf5ac1ef881098656db6779c4d096dfa28b74f6c1a83e62514a8122f",
+      "bytes": 29334,
+      "sha256": "de7fca5b658234950dd29e60c02255c65f62089c3788b51bc10dfcf9cd926163",
       "license": "Traditional words and music in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -161,10 +161,10 @@
       "name": "Patriotic Songs",
       "description": "National and patriotic songs from the United States, Canada, Britain and Australia, from anthems to marching songs.",
       "songCount": 24,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/patriotic.json",
-      "bytes": 29057,
-      "sha256": "dcf1b37a8bf78ed6d25b413141550283242deaad64dbd713f5bab2a7dcf0ae2d",
+      "bytes": 37603,
+      "sha256": "7ba23dcb6b7db9a6be2291f7424cafcad5e18ff591c5679c85b236079a016308",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
@@ -172,10 +172,10 @@
       "name": "Rounds & Camp Songs",
       "description": "Rounds to sing in parts and sing-along camp songs for a group around the fire.",
       "songCount": 20,
-      "revision": 1,
+      "revision": 2,
       "url": "packs/rounds-camp-songs.json",
-      "bytes": 14547,
-      "sha256": "b859e2d700572a0750f9ca2f8720b2b100b16bf2f2bd93fa569d368374fcc361",
+      "bytes": 22396,
+      "sha256": "e2064e2af04dccf4ea191631112f03ffa2969d87d3e610968216016bde5b835e",
       "license": "Words and music are in the public domain. Chord arrangements by Chordially."
     },
     {
